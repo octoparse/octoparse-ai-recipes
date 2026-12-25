@@ -13,6 +13,8 @@ Claude Code・Claude・Codexなど、MCP対応のクライアントで使えま�
  → AIが不満を分類 →「低評価レビューの17%が『片耳だけ充電できない』（比較対象は4%）」
 ```
 
+役に立ったら、ほかの人にも見つけてもらえるよう ⭐ をお願いします。
+
 ## インストール
 
 ### Claude Code（プラグイン：MCPサーバー＋スキル）
@@ -42,7 +44,7 @@ codex mcp login octoparse
 | パス | 内容 |
 |---|---|
 | `plugins/octoparse/.mcp.json` | Octoparse MCPサーバー（`https://mcp.octoparse.com`） |
-| `plugins/octoparse/skills/octoparse-scraping/` | テンプレートの選び方・実行・データ書き出し、テンプレートがない場合のCLIでの自作タスク |
+| `plugins/octoparse/skills/octoparse-scraping/` | テンプレートの選び方・実行・データ取得、テンプレートがない場合の対応（Cloud Agent または CLI での自作タスク） |
 | `plugins/octoparse/skills/voc-analysis/` | レビュー（VOC）分析の手順と、集計スクリプト `analyze_reviews.py` |
 | `examples/` | 実例：AmazonレビューのVOC分析、Googleマップの店舗別VOC分析 |
 | `AGENTS.md` / `CLAUDE.md` | このリポジトリで作業するAIエージェント向けの指示 |
@@ -64,6 +66,8 @@ codex mcp login octoparse
 
 - 解説記事：[VOC分析とは？AIで口コミを収集・分析するやり方](https://www.octoparse.jp/blog/voc-analysis-with-ai-reviews?utm_source=github&utm_medium=referral&utm_campaign=ai-recipes)
 - 解説記事：[AIスクレイピングのやり方｜Octoparse×Claude](https://www.octoparse.jp/blog/ai-scraping-with-octoparse-and-claude?utm_source=github&utm_medium=referral&utm_campaign=ai-recipes)
+- Qiita：[MCPでOctoparseのテンプレートを呼んで、Amazonレビュー1,023件をClaudeに分類させた](https://qiita.com/Octoparse_Japan/items/14e5bc036c24afbca5e4)（`examples/amazon-review-voc/` の手順を詳しく解説）
+- Qiita：[Octoparse Japan の記事一覧](https://qiita.com/Octoparse_Japan)
 - テンプレート一覧：https://www.octoparse.jp/template?utm_source=github&utm_medium=referral&utm_campaign=ai-recipes
 - 無料ダウンロード：https://www.octoparse.jp/download?utm_source=github&utm_medium=referral&utm_campaign=ai-recipes
 

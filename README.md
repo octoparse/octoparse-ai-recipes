@@ -13,6 +13,8 @@ You: "Collect reviews for these 6 earbuds since January and find what the low-ra
  → Agent classifies complaints → "17% of low-star reviews: one earbud stops charging (competitors: 4%)"
 ```
 
+If this saves you time, please give the repo a ⭐ so others can find it.
+
 ## Install
 
 ### Claude Code (plugin: MCP server + skills)
@@ -42,7 +44,7 @@ Add a custom connector with the URL `https://mcp.octoparse.com`. To use the skil
 | Path | What it is |
 |---|---|
 | `plugins/octoparse/.mcp.json` | Octoparse MCP server (`https://mcp.octoparse.com`) |
-| `plugins/octoparse/skills/octoparse-scraping/` | How to pick and run templates, export data, and fall back to the Octoparse CLI for custom pages |
+| `plugins/octoparse/skills/octoparse-scraping/` | How to pick and run templates, get the data, and handle sites without a template (Cloud Agent or Octoparse CLI) |
 | `plugins/octoparse/skills/voc-analysis/` | Review (VOC) analysis workflow + `analyze_reviews.py` for first-pass counts |
 | `examples/` | Worked examples: Amazon review VOC, Google Maps store-by-store VOC |
 | `AGENTS.md` / `CLAUDE.md` | Instructions for agents working in this repo |
@@ -64,6 +66,13 @@ After installing, ask your agent:
 
 - Octoparse MCP docs: https://www.octoparse.com/docs?utm_source=github&utm_medium=referral&utm_campaign=ai-recipes
 - Templates: https://www.octoparse.com/template?utm_source=github&utm_medium=referral&utm_campaign=ai-recipes
+
+Articles (Japanese):
+
+- Qiita: [MCPでOctoparseのテンプレートを呼んで、Amazonレビュー1,023件をClaudeに分類させた](https://qiita.com/Octoparse_Japan/items/14e5bc036c24afbca5e4) — the worked example in `examples/amazon-review-voc/`, step by step
+- Qiita: [Octoparse Japan's articles](https://qiita.com/Octoparse_Japan)
+- Blog: [VOC分析とは？AIで口コミを収集・分析するやり方](https://www.octoparse.jp/blog/voc-analysis-with-ai-reviews?utm_source=github&utm_medium=referral&utm_campaign=ai-recipes)
+- Blog: [AIスクレイピングのやり方｜Octoparse×Claude](https://www.octoparse.jp/blog/ai-scraping-with-octoparse-and-claude?utm_source=github&utm_medium=referral&utm_campaign=ai-recipes)
 
 Collect only public data and follow each website's terms of use.
 

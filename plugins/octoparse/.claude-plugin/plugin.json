@@ -1,7 +1,7 @@
 {
   "name": "octoparse",
   "displayName": "Octoparse",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Collect web data with Octoparse templates via MCP, then analyze it with Claude: reviews, products, stores and more.",
   "author": {
     "name": "Octoparse",

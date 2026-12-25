@@ -17,8 +17,8 @@ Never ask the user to paste an API key into the conversation, and never print or
 Follow the two skill files; they are the source of truth:
 
 1. Collection: `plugins/octoparse/skills/octoparse-scraping/SKILL.md`
-   - Templates first (`search_templates` → read the input schema → `execute_task` → `get_task_status` → `export_data`).
-   - Custom tasks with the Octoparse CLI only when no template fits.
+   - Templates first (`search_templates` → `get_template` to read the input schema → `create_template_scraper` → `list_cloud_runs` → `get_data`).
+   - When no template fits: the Cloud Agent (`create_agent_scraper` / `create_agent_data_task`) or a custom task with the Octoparse CLI.
 2. Analysis: `plugins/octoparse/skills/voc-analysis/SKILL.md`
    - First-pass counts: `python3 plugins/octoparse/skills/voc-analysis/scripts/analyze_reviews.py <csv> --group <col>`
    - Then read the low-star reviews, classify themes, compare groups, and report findings + what to collect next.

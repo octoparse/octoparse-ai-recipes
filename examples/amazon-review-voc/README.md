@@ -15,8 +15,11 @@
 | Step | Call | Result |
 |---|---|---|
 | Find template | `search_templates("amazon jp review")` | `amazon-jp-review-details-scraper` |
-| Run | `execute_task` with `aSIN: [6 ASINs]`, `review_Date_Time: "2025-1-1"` | completed, 1,023 rows |
-| Export | `export_data` in pages of 100 | 1,020 unique reviews |
+| Read inputs | `get_template` | `aSIN`, `review_Date_Time` |
+| Run | `create_template_scraper` with `aSIN: [6 ASINs]`, `review_Date_Time: "2025-1-1"`, then `list_cloud_runs` until finished | 1,023 rows |
+| Get data | `get_data` in pages of 100 | 1,020 unique reviews |
+
+This example was recorded in October 2026 with an earlier version of the Octoparse MCP tools. The table uses the current tool names.
 
 ## 3. Analysis
 
